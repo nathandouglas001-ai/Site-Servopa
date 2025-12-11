@@ -1,0 +1,1 @@
+export const brazilStates = ["SP","RJ","MG","ES","PR","SC","RS"];

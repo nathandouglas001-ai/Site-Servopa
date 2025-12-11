@@ -1,0 +1,1 @@
+export default function TrustSection(){return (<section className='p-4'>Trust</section>);}

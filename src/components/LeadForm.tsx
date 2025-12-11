@@ -1,0 +1,1 @@
+export default function LeadForm(){return (<form className='p-4'>Form</form>);}

@@ -1,0 +1,1 @@
+export default function HeroSection(){return (<section className='p-4'>Hero</section>);}

@@ -1,0 +1,1 @@
+export default function WhatsAppButton(){return (<a>WhatsApp</a>);}
